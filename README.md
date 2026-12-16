@@ -47,6 +47,7 @@ Most examples have a single payload named `<stream>.0.sds`. A few examples inten
 | `temperature.sds.yml` | A 1 Hz ambient temperature sensor. It demonstrates a simple low-rate float stream with a `temp` value in degrees Celsius. |
 | `Test_In.sds.yml` | A 16.6 kHz test input stream with empty units on unsigned 16-bit `x`, `y`, and `z` values. It demonstrates a three-channel integer input dataset spread across multiple payload files. |
 | `Test_Out.sds.yml` | A 1 kHz test output stream with an empty units on unsigned 16-bit `x` and `y` values. It demonstrates a two-channel integer output dataset spread across multiple payload files, including the `.p.sds` payload filename variant. |
+| `ToF.sds.yml` | A 10 Hz Time-of-Flight sensor stream containing two records. Each record contains an 8 x 8 matrix of signed 16-bit `distance_mm` values in millimeters, followed by an 8 x 8 matrix of unsigned 8-bit `target_status` values, demonstrating two-dimensional sensor data. |
 
 Together, these files cover common SDS use cases: scalar sensor channels, calibrated units and scale factors, sparse metadata, empty and single-record recordings, multi-file recordings, custom tick frequency, large binary blocks, audio payloads, still image payloads, and raw video payloads.
 
