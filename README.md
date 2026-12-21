@@ -54,4 +54,7 @@ Together, these files cover common SDS use cases: scalar sensor channels, calibr
 
 ## Converted recordings
 
-The `converted/` directory contains human-readable or playable versions of the SDS recordings. Value streams are converted to CSV, audio streams to WAV, and image streams to MP4. Each output keeps the source file's stream name and label; for example, `accelerometer.0.sds` becomes `converted/accelerometer.0.csv`, and `Test_Out.0.p.sds` becomes `converted/Test_Out.0.p.csv`. The matching `*.sds.yml` file supplies the value layout or media format used for conversion.
+The `converted/` directory contains human-readable or playable versions of the SDS recordings. Value streams are converted to CSV and JSONL, audio streams to WAV, and image streams to MP4. Each output keeps the source file's stream name and label; for example, `accelerometer.0.sds` becomes `converted/accelerometer.0.csv`, and `Test_Out.0.p.sds` becomes `converted/Test_Out.0.p.csv`. The matching `*.sds.yml` file supplies the value layout or media format used for conversion.
+
+> [!NOTE]  
+> `Test_In.3.jsonl` is omitted from the `converted/` directory due to its large size (136 MB).
